@@ -1,0 +1,17 @@
+title: Fungos argentinos
+date: 2026-12-14
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/hypholoma-sp-img-0365-editado.jpg
+      caption_pt: Hypholoma sp. encontrado em Lago Puelo, Argentina (2024)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Hypholoma sp. found in Lago Puelo, Argentina (2024)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+    - image: /src/assets/uploads/mycena-sp-img-0371-editado.jpg
+      caption_pt: Mycena sp. encontrado em Lago Puelo, Argentina (2024)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Mycena sp. found in Lago Puelo, Argentina (2024)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+  type: gallery
