@@ -1,0 +1,12 @@
+title: "Fungos tailandeses "
+date: 2026-12-14
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/duvida-filoboletus-manipularis-img-8064-editado.jpg
+      caption_pt: Fungos encontrados em Mae Chaem, Tailândia (2023)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Fungi found in Mae Chaem, Tailândia (2023)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+  type: gallery
