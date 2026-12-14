@@ -1,0 +1,17 @@
+title: Amanita muscaria na Argentina
+date: 2026-12-14
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/amanita-muscaria-img-0221-editado.jpg
+      caption_pt: Amanita muscaria encontrada em Lago Puelo, na Argentina (2024)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Amanita muscaria found in Lago Puelo, Argentina (2024)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+    - image: /src/assets/uploads/amanita-muscaria-img-0222-editado.jpg
+      caption_pt: Amanitas muscarias encontradas em Lago Puelo, na Argentina (2024)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Amanita muscaria found in Lago Puelo, Argentina (2024)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+  type: gallery
