@@ -1,0 +1,12 @@
+title: Fungo encontrado por Augusto, na Tailândia
+date: 2026-12-14
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/ganoderma-lucidum-2-img-7092-editado.jpg
+      caption_pt: Fungo Ganoderma lucidum encontrado em Chiang Mai, Tailândia (2023)
+      subcaption_pt: "[esporo enviado por Augusto Bennemann]"
+      caption_en: Ganoderma lucidum found in Chiang Mai, Thailand (2023)
+      subcaption_en: "[spore sent by Augusto Bennemann]"
+  type: gallery
