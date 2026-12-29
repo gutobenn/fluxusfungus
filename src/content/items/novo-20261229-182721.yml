@@ -1,0 +1,12 @@
+title: Cogumelos encontrados na Inglaterra
+date: 2026-12-29
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/cogumelo-norwich.jpg
+      caption_pt: Fungos encontrados em Norwich, Inglaterra (2026)
+      subcaption_pt: "[esporo enviado por Carolina Marostica]"
+      caption_en: Fungi found in Norwich, England (2026)
+      subcaption_en: "[spore sent by Carolina Marostica]"
+  type: gallery
