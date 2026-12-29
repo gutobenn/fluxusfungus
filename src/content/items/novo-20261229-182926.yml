@@ -1,0 +1,17 @@
+title: Cogumelos encontrados em Porto Alegre
+date: 2026-12-29
+show_pt: true
+show_en: true
+content:
+  pictures:
+    - image: /src/assets/uploads/963003061-2912024422517385-2590372506739005341-n.jpg
+      caption_pt: Fungos encontrados em Capela de Santana (2026)
+      subcaption_pt: "[esporo enviado por Joana Bernardes]"
+      caption_en: Fungi found in Capela de Santana (2026)
+      subcaption_en: "[spore sent by Joana Bernardes]"
+    - image: /src/assets/uploads/957979067-1194493223228536-6474466913865933565-n.jpg
+      caption_pt: Fungos encontrados em Capela de Santana (2026)
+      subcaption_pt: "[esporo enviado por Joana Bernardes]"
+      caption_en: Fungi found in Capela de Santana (2026)
+      subcaption_en: "[spore sent by Joana Bernardes]"
+  type: gallery
